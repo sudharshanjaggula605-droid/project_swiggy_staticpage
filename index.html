@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+*{
+    margin: 0px;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: orangered;
+}
+
+.parent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    color: whitesmoke;
+    flex-wrap: wrap;
+}
+
+.child1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    flex-wrap: wrap;
+    list-style: none;
+}
+.butt{
+    height: 45px;
+    width: 150px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+}
+
+.butt:hover{
+    box-shadow: 0 0 20px #4895ef;
+    transform: scale(1.05);
+}
+
+main{
+    text-align: center;
+    padding: 40px 5%;
+}
+
+main h1{
+    color: white;
+    font-size: clamp(28px, 5vw, 50px);
+}
+
+.child2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 30px auto;
+    width: 100%;
+    max-width: 900px;
+    padding: 0 10px;
+    list-style: none;
+}
+.child2 li{
+    flex: 1;
+}
+@media (max-width: 768px){
+    .child2{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .location-btn,
+    .search-btn{
+        width: 100%;
+    }
+}
+
+
+
+.location-btn{
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    font-weight: bolder;
+    font-size: 15px;
+    color: grey;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+
+
+.parent1{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.swiggy{
+    width: 100%;
+    max-width: 650px;
+}
+.su{
+    margin-top: 12px;
+}
+
+
+.parent2,
+.parent3{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    padding: 30px 5%;
+}
+
+.box,
+.box1{
+    text-align: center;
+}
+.box:hover{
+    box-shadow: 5px 5px 10px grey;
+    border-radius: 10px;
+
+
+}
+.box1:hover{
+    box-shadow: 5px 5px 10px grey;
+    border-radius: 10px;
+}
+
+.box img,
+.box1 img{
+    width: 100%;
+    border-radius: 10px;
+}
+.search-btn{
+    width: 100%;
+    height: 60px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bolder;
+    font-size: 15px;
+    color: grey;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 15px;
+    text-align: left;
+}
+
+.parent4{
+    background-color: black;
+    padding: 40px 5%;
+}
+
+.child6{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.child5{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#phone{
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 5px 5px 5px black;
+}
+
+.parent5,
+.parent6{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px 5%;
+}
+
+.btn,
+.btn1{
+    width: 100%;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid lightgrey;
+    background: white;
+}
+
+.btn:hover,
+.btn1:hover{
+    box-shadow: 5px 5px 10px grey;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px){
+    ul{
+        justify-content: center;
+        font-size: 16px;
+    }
+
+    .parent{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .child6{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+.parent7{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    background-color: lightgray;
+    padding: 40px 5%;
+}
+
+.child7{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+#ul2{
+    font-weight: bolder;
+}  
+@media (max-width: 768px){
+    .parent7{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .child7{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    #ul2{
+        padding: 0;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+    <header>
+        <nav class="parent">
+            <div class="child1">
+                <img src="https://dioguwdgf472v.cloudfront.net/media/logos/equityinvest/Company/swiggy_logo-d006ff6787f8dfd2.jpg"
+                    alt="" width="50px" height="50px" style="border-radius: 10px;" id="logo">
+                <h1 style="font-family: Arial, Helvetica, sans-serif;">Swiggy</h1>
+            </div>
+            <ul type="none" class="nav-links">
+                <li class="su">Swiggy Corporate</li>
+                <li class="su">Partner with us</li>
+                <li><button class="butt" style="border: transparent;">Get The APP ↗</button></li>
+                <li><button class="butt" style="background-color: black; color: white; border: transparent;">Sign
+                        in</button></li>
+            </ul>
+        </nav>
+        <main>
+            <h1 style="color: white; font-size: 50px; margin-top: 40px;">Order food. Shop <br>
+                groceries. Swiggy it!</h1>
+    <ul class="child2">
+    <li>
+        <button class="location-btn">
+            <i class="fa-solid fa-location-dot" style="color: orangered; font-size: 20px;"></i>
+            Enter your location
+        </button>
+    </li>
+
+    <li>
+        <button class="search-btn">
+            <i class="fa-solid fa-magnifying-glass" style="font-size: 20px;"></i>
+            <span>Search for restaurant, item or more</span>
+        </button>
+    </li>
+</ul>
+
+        
+            <div class="parent1">
+                <div class="child3">
+                    <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/23/faa6d07d-e43c-4aa1-90d8-eda6c14e467d_Food2BU.png"
+                        alt="" width="700px" class="swiggy">
+                </div>
+                    <div class="child4">
+                        <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/23/7a7904a7-e0a9-4466-8226-715999664e83_IM2BU.png"
+                            alt="" width="700px" class="swiggy">
+                    </div>
+            </div>
+        </main>
+    </header>
+    <h1 style="margin-left: 50px;">Order our best food options</h1>
+    <div class="parent2">
+        <div class="box">
+            <img src="https://img.freepik.com/premium-vector/cartoon-chicken-biryani-indian-food-food-vector-illustrator-generative-ai_913266-2540.jpg?w=740" alt="" width="200px" style="border-radius: 10px; ">
+            <h2>Biryani</h2>
+        </div>
+        <div class="box">
+            <img src="https://static.vecteezy.com/system/resources/previews/029/160/372/large_2x/tasty-top-view-pizza-italian-traditional-round-pizza-on-white-background-ai-generative-free-photo.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Pizza</h2>
+        </div>
+        <div class="box">
+            <img src="https://img.freepik.com/premium-photo/birthday-cake-white-background_884296-2350.jpg?w=2000" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Cake</h2>
+        </div>
+        <div class="box">
+            <img src="https://static.vecteezy.com/system/resources/previews/030/669/074/non_2x/ice-cream-with-white-background-high-quality-ultra-free-photo.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Ice Cream</h2>
+        </div>
+        <div class="box">
+            <img src="https://thumbs.dreamstime.com/b/ice-cream-milkshake-isolated-white-background-refreshing-ice-cream-milkshake-isolated-white-background-perfect-summer-355295592.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Shake</h2>
+        </div>
+        <div class="box">
+            <img src="https://img.freepik.com/premium-photo/beef-kebab-white-background-3d-illustration_890887-12628.jpg" alt="" width="200px" style="border-radius: 10px;"> 
+            <h2>Kebab</h2>
+        </div>
+        <div class="box">
+            <img src="https://thumbs.dreamstime.com/b/dosa-indian-food-chutney-isolated-white-background-354399610.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Dosa</h2>
+        </div>
+        <div class="box">
+            <img src="https://static.vecteezy.com/system/resources/previews/030/660/713/large_2x/spaghetti-with-white-background-high-quality-ultra-free-photo.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Pasta</h2>
+        </div>
+        <div class="box">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.Y7eTSNKnQMW8X5u9xLdz8AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Salad</h2>
+        </div>
+        <div class="box">
+            <img src="https://static.vecteezy.com/system/resources/previews/026/554/380/large_2x/classic-chicken-noodle-soup-isolated-on-white-background-photo.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Soup</h2>
+        </div>
+        <div class="box">
+            <img src="https://img.freepik.com/premium-photo/sushi-white-background_349893-3074.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Sushi</h2>
+        </div>
+        <div class="box">
+            <img src="https://static.vecteezy.com/system/resources/previews/028/051/426/large_2x/burger-productgraphy-white-background-photo.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Burger</h2>
+        </div>
+        <div class="box">
+            <img src="https://img.freepik.com/premium-photo/french-fries-white-background_1057389-26005.jpg" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Fries</h2>
+        </div>
+        <div class="box">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.UnxZXdJkuWQYF4UxvTFz5gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" width="200px" style="border-radius: 10px;">
+            <h2>Sandwich</h2>
+        </div>
+    </div>
+    <h2 style="margin-left: 50px;">Shop groceries on Instamart</h2>
+ <div class="parent3">
+    <div class="box1">
+        <img src="https://thumbs.dreamstime.com/b/fruits-vegetables-white-background-isolated-83120190.jpg" alt="" width="200px" style="border-radius: 10px; height: 150px;">
+        <h2>Vegetables & Fruits</h2>
+     </div>
+    <div class="box1">
+        <img src="https://tse1.explicit.bing.net/th/id/OIP.PWqBJxBR-OMjfNJpQSu8_wHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" width="200px" style="border-radius: 10px; height: 150px;">
+        <h2>Dairy & Eggs</h2>
+     </div>
+    <div class="box1">
+        <img src="https://th.bing.com/th/id/OIP.DczBoCP-xOSIvF20awbcDQHaGm?w=211&h=189&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="" width="200px" style="border-radius: 10px; height: 150px;">
+        <h2>Rice,Atta and Dals</h2>
+     </div>
+    <div class="box1">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.vM4N2iQSHyUUR0SAExHc2wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" width="200px" style="border-radius: 10px; height: 150px;">
+        <h2>Snacks & Branded Foods</h2>
+    </div>
+    <div class="box1">
+        <img src="https://img.freepik.com/premium-photo/isolated-harvey-wallbanger-cocktail-drink-white-background-jpg_1075459-7871.jpg" alt="" width="200px" style="border-radius: 10px; height: 150px;">
+        <h2>Beverages</h2>
+    </div>
+    <div class="box1">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.rH2eOSzbwbrmnVaITW9YOQHaGk?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" width="200px" style="border-radius: 10px; height: 150px;">
+        <h2>Frozen Food</h2>
+    </div>
+    <div class="box1">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.tVCtlH1ydER9iyGoS47JrQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" width="200px" style="border-radius: 10px; height: 150px;">
+        <h2>Personal Care</h2>
+     </div>
+
+ </div>
+ <div class="parent4">
+   <div class="child6">
+    <section id="sec">
+        <div class="child5">
+    <img src="https://dioguwdgf472v.cloudfront.net/media/logos/equityinvest/Company/swiggy_logo-d006ff6787f8dfd2.jpg"
+                    alt="" width="50px" height="50px" style="border-radius: 10px;" id="logo">
+                <h3 style="font-family: Arial, Helvetica, sans-serif; color: orangered; font-size: 20px;">Swiggy</h3>
+   </div>
+        <h1 style="color: whitesmoke; font-weight: bolder;">Get the swiggy app Now!</h1>
+   <p style="color: whitesmoke; font-weight: bolder;">For best offers and discounts curated specially for you</p>
+    </section>
+   <img src="https://hogr.app/img/future_new1.webp" alt="" width="500px" id="phone">
+   </div>
+ </div>
+ <h1 style="margin-left: 50px;">Cities with food delivery</h1>
+ <section class="parent5">
+     <button class="btn"><h3>Ahmedabad</h3></button>
+     <button class="btn"><h3>Bangalore</h3></button>
+     <button class="btn"><h3>Chennai</h3></button>
+     <button class="btn"><h3>Delhi</h3></button>
+     <button class="btn"><h3>Gurgaon</h3></button>
+     <button class="btn"><h3>Hyderabad</h3></button>
+     <button class="btn"><h3>Indore</h3></button>
+     <button class="btn"><h3>Jaipur</h3></button>
+     <button class="btn"><h3>Kochi</h3></button>
+     <button class="btn"><h3>Kolkata</h3></button>
+     <button class="btn"><h3>Mumbai</h3></button>
+     <button class="btn"><h3>Pune</h3></button>
+     <button class="btn"><h3>Surat</h3></button>
+     <button class="btn"><h3>Noida</h3></button>
+ </section>
+ <h1 style="margin-left: 50px;">Cities with grocery delivery</h1>
+ <section class="parent6">
+     <button class="btn1"><h3>Order grocery delivery in Bangalore</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Chennai</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Delhi</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Gurgaon</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Hyderabad</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Kochi</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Kolkata</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Mumbai</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Pune</h3></button>
+     <button class="btn1"><h3>Order grocery delivery in Noida</h3></button>
+ </section>
+ <div class="parent7">
+     <div class="child5">
+    <img src="https://dioguwdgf472v.cloudfront.net/media/logos/equityinvest/Company/swiggy_logo-d006ff6787f8dfd2.jpg"
+                    alt="" width="50px" height="50px" style="border-radius: 10px;" id="logo">
+                <h3 style="font-family: Arial, Helvetica, sans-serif; color: orangered; font-size: 20px;">Swiggy</h3>
+            </div>
+                <div class="child7">
+                      <ul type="none" style="line-height: 2;" id="ul2">
+                    <li style="font-size: bolder;">Company</li>
+                    <li>About</li>
+                    <li>Swiggy Corporate</li>
+                    <li>Careers</li>
+                    <li>Team</li>
+                    <li>Swiggy one</li>
+                    <li>Swiggy Blog</li>
+                    <li>Swiggy Dineout</li>
+                    <li>Minis</li>
+                    <li>pyng</li>
+                </ul>
+                <ul type="none" style="line-height: 2;" id="ul2">
+                    <li>Contact</li>
+                    <li>Help & Support</li>
+                    <li>Partner with us</li>
+                    <li>Ride with us</li> 
+                    </ul>
+                <ul type="none" style="line-height: 2;" id="ul2">
+                    <li>Legal</li>
+                    <li>Terms & Conditions</li>
+                    <li>Refund & Cancellation</li>
+                    <li>Privacy Policy</li>
+                    <li>Cookie Policy</li>
+                    <li>Offer Terms</li>
+                    <li>Phishing & Fraud</li>
+                </ul>
+                <ul type="none" style="line-height: 2;" id="ul2">
+                    <li>Social Links</li>
+                    <li>Facebook</li>
+                    <li>Twitter</li>
+                    <li>Instagram</li>
+                    <li>Youtube</li>
+                </ul>
+                </div>
+    </div>
+    <footer style="background-color: black; color: white; text-align: center; padding: 20px; height: 100%; width: 100%;">
+        <h3>© 2025 Swiggy. All rights reserved.</h3>
+    </footer>
+</body>
+
+</html>
